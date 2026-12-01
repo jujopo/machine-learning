@@ -15,7 +15,7 @@ class LogisticRegressionGD(BaseLinearClassifier):
         Random number generator seed for random weight initialization.
     
         
-    Atrtributes
+    Attributes
     -------------
     w_ : 1d-array
         Weights after training.
